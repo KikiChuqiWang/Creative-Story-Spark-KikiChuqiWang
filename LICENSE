@@ -1,0 +1,28 @@
+Creative Story Spark
+Copyright (c) 2026 Chuqi Wang.
+
+This work, including its code and content, is licensed under the
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+License (CC BY-NC-ND 4.0).
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+Under this license, you may share this work unchanged, as long as you:
+- Attribution: give credit to Chuqi Wang and link to this license;
+- NonCommercial: do not use it for any commercial purpose;
+- NoDerivatives: do not share any modified or adapted version.
+
+Requirements to run:
+- Mac with Xcode 26 or later; iPhone or Simulator with iOS 26 or later
+- Your own Firebase project with Anonymous Auth, Firestore, Storage, and
+  AI Logic (Gemini Developer API)
+
+This software is provided "as is", without warranty of any kind.
+
+Contact:
+Kiki Chuqi Wang
+Boston College
+- Email: wangevv@bc.edu
+- LinkedIn: https://www.linkedin.com/in/kiki-chuqi-wang-29b746190/
+- GitHub: https://github.com/KikiChuqiWang
